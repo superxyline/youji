@@ -113,11 +113,15 @@
 
 ## 快速开始
 
-1. 从 [Release](https://github.com/superxyline/youji/releases/latest) 下载对应架构 APK 安装：
-   - `arm64-v8a`：现代手机 / 平板（推荐）
-   - `armeabi-v7a`：老设备 32 位
-   - `x86_64`：模拟器 / 平板
-2. 安装即可使用，无需任何配置
+从下方链接下载对应架构 APK，安装即可使用，无需任何配置：
+
+| 架构 | 设备 | 下载 |
+| --- | --- | --- |
+| `arm64-v8a` | 现代手机 / 平板（推荐） | [youji-v0.0.1-arm64.apk](https://cdn.jsdelivr.net/gh/superxyline/youji@release-assets/youji-v0.0.1-arm64.apk) |
+| `armeabi-v7a` | 老设备 32 位 | [youji-v0.0.1-armv7.apk](https://cdn.jsdelivr.net/gh/superxyline/youji@release-assets/youji-v0.0.1-armv7.apk) |
+| `x86_64` | 模拟器 / x86 平板 | 超 CDN 单文件限制，请自行构建 |
+
+> APK 托管于 jsDelivr CDN（`release-assets` 分支），国内直连可下载。
 
 也可以自行构建：
 
