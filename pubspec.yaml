@@ -1,0 +1,43 @@
+name: game_tracker
+description: "个人游戏通关记录：游戏名、封面、通关时间、通关平台与游玩状态。"
+publish_to: 'none'
+
+version: 0.0.1+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  intl: ^0.20.2 # 中文本地化（日期选择器等）
+  html_unescape: ^2.0.0 # Steam 搜索页 HTML 实体解码
+  get: ^4.7.2 # 状态管理与路由
+  share_plus: ^13.1.0 # 导出备份分享（pure_live 同款）
+  path_provider: ^2.1.5 # 临时目录（备份文件）
+  file_picker: ^13.4.1 # 导入备份选文件
+  excel: ^4.0.6 # 导出美观的 xlsx 表格
+  shared_preferences: ^2.5.5 # 本地持久化（JSON 数组）
+  cached_network_image: ^4.0.0 # 封面缓存与失效占位
+  http: ^1.1.0 # Steam 公开接口请求
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4 # 图标生成
+
+# 图标：蓝渐变底 + 奖杯（assets/icon/ 由 PIL 生成）
+flutter_launcher_icons:
+  image_path: "assets/icon/icon.png"
+  android: "ic_launcher"
+  min_sdk_android: 21
+  adaptive_icon_background: "assets/icon/icon_bg.png"
+  adaptive_icon_foreground: "assets/icon/icon_fg.png"
+
+flutter:
+  uses-material-design: true
