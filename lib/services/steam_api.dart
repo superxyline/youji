@@ -189,6 +189,10 @@ class SteamApi {
           if (cut != null && cut.start > 10) {
             desc = desc.substring(0, cut.start).trim();
           }
+          // 整段纯推广（"3DMxxx专区提供了…"句式）直接丢弃
+          if (desc.startsWith('3DM') || desc.contains('专区提供')) {
+            desc = '';
+          }
           release = _tdReleaseRe.firstMatch(html)?.group(1)?.trim() ?? '';
         }
       } catch (_) {

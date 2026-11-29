@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/superxyline/youji/releases/latest"><b>下载安装</b></a> ·
   <a href="#快速开始"><b>快速开始</b></a> ·
   <a href="#功能列表"><b>功能列表</b></a> ·
   <a href="#数据来源"><b>数据来源</b></a> ·
@@ -17,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/版本-0.0.1-2196F3" alt="0.0.1">
+  <a href="https://github.com/superxyline/youji/releases/latest"><img src="https://img.shields.io/github/v/release/superxyline/youji?color=2196F3&label=%E6%AD%A3%E5%BC%8F%E7%89%88" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Flutter-3.47-02569B?logo=flutter&logoColor=white" alt="Flutter 3.47">
   <img src="https://img.shields.io/badge/Android-5.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 5.0+">
   <img src="https://img.shields.io/badge/数据源-3DM%20%7C%20Steam%20%7C%20快懂百科-FF6A00" alt="3DM | Steam | 快懂百科">
@@ -40,6 +41,14 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="preview_image/home.png"><img src="preview_image/home.png" width="320" alt="首页 · 列表视图"></a>
+</p>
+
+<p align="center">
+  <sub>首页 · 列表视图：状态筛选、搜索历史、卡片/列表切换，简介自动填充</sub>
+</p>
 
 ## 功能列表
 
@@ -104,8 +113,13 @@
 
 ## 快速开始
 
-1. `git clone` 本仓库（或直接从 Release 下载 APK）
-2. 安装到手机即可使用，无需任何配置
+1. 从 [Release](https://github.com/superxyline/youji/releases/latest) 下载对应架构 APK 安装：
+   - `arm64-v8a`：现代手机 / 平板（推荐）
+   - `armeabi-v7a`：老设备 32 位
+   - `x86_64`：模拟器 / 平板
+2. 安装即可使用，无需任何配置
+
+也可以自行构建：
 
 ```bash
 # 构建 arm64 release APK

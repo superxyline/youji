@@ -25,10 +25,26 @@ class LibraryController extends GetxController {
   void onInit() {
     super.onInit();
     records.assignAll(Get.find<StorageService>().load());
+    _migrateDirtyDescriptions();
     listView.value = Get.find<StorageService>().getBool('home_list_view');
     sortMode.value = SortMode
         .values[Get.find<StorageService>().getInt(_sortKey) %
             SortMode.values.length];
+  }
+
+  /// 一次性数据清洗：早期版本可能存入 3DM 推广句简介
+  /// （"3DMxxx专区提供了…"句式），置空处理。
+  void _migrateDirtyDescriptions() {
+    final dirty = records
+        .where((e) =>
+            e.description.contains('专区提供') ||
+            e.description.startsWith('3DM'))
+        .toList();
+    if (dirty.isEmpty) return;
+    for (final e in dirty) {
+      e.description = '';
+    }
+    Get.find<StorageService>().saveAll(records);
   }
 
   void toggleViewMode() {
